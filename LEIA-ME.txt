@@ -1,0 +1,2 @@
+MunnizX V90
+Publique TODOS os arquivos na raiz do GitHub Pages. Abra primeiro /app-v90.html (HTTPS), nao o endereco antigo. Remova o atalho antigo e adicione novamente pelo Safari ou Chrome. Teste o PNG /munnizx-v90-180.png diretamente no Safari. Nao edite os arquivos HTML ou o cache de integridade. Em preview local, a verificacao usa a estrutura DOM quando os bytes originais nao podem ser lidos; essa verificacao tem limites. Autoplay depende do navegador.
